@@ -6,9 +6,9 @@
 # remember that if you're using recon to generate id,
 # run this from root - TO-DO: add NE=1 to check
 
-username="apimodernuser"
-password="ThisIsHowWeDoThingsN0w"
-url="https://casper.hcsc.net:8443"
+username="apiuser"
+password="apipass"
+url="https://yourjss.domain.tld"
 
 currentUser=$(stat -f %Su "/dev/console")
 currentUserHome=$(dscl . read "/Users/$currentUser" NFSHomeDirectory | awk ' { print $NF } ')
